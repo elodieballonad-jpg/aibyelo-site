@@ -4,3 +4,42 @@
 @media(max-width:1000px){.wrap{width:calc(100% - 56px)}.nav{flex-wrap:wrap;gap:0;padding:15px 0}.nav-links{flex-wrap:wrap;justify-content:flex-end;gap:12px 20px}.hero-content{width:calc(100% - 56px);padding:80px 0}.hero{min-height:auto}.pillar{padding:24px}.section{padding-block:68px}.video-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.wrap{width:calc(100% - 36px)}.masthead{position:relative}.nav{display:grid;grid-template-columns:1fr auto;gap:12px}.nav-links{grid-column:1/-1;grid-row:2;justify-content:flex-start;gap:8px 15px;font-size:.68rem}.nav-contact{display:none}.language{grid-column:2;grid-row:1}.hero{min-height:auto}.hero-content{width:calc(100% - 36px);padding:54px 0 48px}.hero h1{font-size:clamp(2.6rem,10.5vw,4.5rem);letter-spacing:-.045em}.hero .location{margin-top:2rem}.section{padding-block:50px}.intro,.split,.cards,.steps,.feature,.video-grid,.contacts,.footer-grid{grid-template-columns:1fr}.intro{gap:12px;margin-bottom:30px}.pillars{grid-template-columns:1fr}.pillar{min-height:240px;border-right:0;border-bottom:1px solid var(--line)}.pillar:last-child{border-bottom:0}.num{margin-bottom:1.7rem}.page-head{padding:55px 0 40px}.page-head h1{font-size:clamp(3rem,11vw,4.5rem)}.card{padding:24px}.feature .reel{max-width:300px;margin-inline:auto}.button{min-height:48px}.location{margin-top:1.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Organic Intelligence — Daylight edition. Ivory, stone and forest. */
+:root{color-scheme:light;--paper:#f7f3eb;--mineral:#efe5d4;--sage:#e1e9df;--ink:#26342b;--accent-ink:#78542f;--muted:#58574d;--line:#b8a38a70}
+body{background:var(--paper);color:var(--ink)}
+a:hover{color:var(--accent-ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--accent-ink)}
+.masthead{background:#f7f3ebf5;border-bottom-color:var(--line)}
+.wordmark{color:var(--forest)}
+.seal,.nav-links a[aria-current=page],.language{color:var(--accent-ink);border-color:var(--accent-ink)}
+.eyebrow,.accent,.num,.label,.link,.contact-card a{color:var(--accent-ink)}
+.card .label{color:var(--accent-ink)}
+.link:hover{color:var(--forest);border-color:var(--forest)}
+.button{background:var(--forest);color:var(--paper);border-color:var(--forest)}
+.button:hover{background:#385747;color:var(--paper);border-color:#385747}
+.button.outline{color:var(--forest);border-color:#82745e;background:transparent}
+.button.outline:hover{color:var(--ink);border-color:var(--forest);background:#e1e9df}
+.hero{background:radial-gradient(ellipse at 92% 20%,#c6d6c680,transparent 60%),linear-gradient(120deg,#f7f3eb 0%,#efe5d4 80%);min-height:clamp(490px,68vh,700px)}
+.hero .accent{color:var(--forest)}
+.hero .location,.location{color:#645b4d}
+.page-head{background:radial-gradient(ellipse at 100% 0%,#c6d6c680,transparent 65%),var(--mineral)}
+.section{background:var(--paper)}
+main>.section:nth-of-type(odd){background:#eee8dc}
+#univers{background:var(--paper)}
+#about{background:#e1e9df}
+#portfolio{background:#f4eee3}
+.pillar{background:linear-gradient(145deg,#f8f4ec,#eee4d4);border-color:var(--line)}
+.pillar:nth-child(2){background:linear-gradient(145deg,#edf1e9,#dce7dc)}
+.pillar:nth-child(3){background:linear-gradient(145deg,#f5f1e8,#e6dfd1)}
+.card,.film,.contact-card{background:#fbf8f1;border-color:var(--line)}
+.portrait-wrap{background:#d6c7b0}
+.quote-band{background:linear-gradient(115deg,#e0e9dd,#f0eadc);color:var(--forest)}
+.quote-band .lede{color:var(--muted)}
+.site-footer{background:#263d30;color:#efe5d4;--line:#efe5d44a}
+.site-footer .wordmark,.site-footer .seal{color:#efe5d4}
+.site-footer .seal{border-color:#b99a64}
+.site-footer a:hover{color:#fff7e9}
+.site-footer a:focus-visible{outline-color:#efe5d4}
+@media(max-width:1000px){.hero{min-height:auto}}
+@media(max-width:680px){.hero{min-height:auto}.hero-content{padding-top:60px;padding-bottom:54px}}
