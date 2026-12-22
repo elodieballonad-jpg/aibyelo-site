@@ -1,0 +1,27 @@
+# AI by Elo
+
+> Independent AI consulting, training and creative services in Dubai and online, in English and French.
+
+Official website: https://aibyelo.fr/
+Founder: Élodie Ballonad.
+The following are independent HTML pages with directly readable content. JavaScript is not required to read the service descriptions.
+
+## English
+- [AI consulting and automation — Pro](https://aibyelo.fr/pro/): workflow audits, AI strategy, automation and content systems.
+- [AI training — Academy](https://aibyelo.fr/academy/): ChatGPT workshops, individual training, youth workshops and professional education.
+- [Creative Studio](https://aibyelo.fr/studio/): AI films, motion design and creative experiments.
+- [About](https://aibyelo.fr/about/)
+- [Contact](https://aibyelo.fr/contact/)
+- [Journal](https://aibyelo.fr/journal/)
+
+## Français
+- [Conseil IA et automatisation](https://aibyelo.fr/fr/pro/)
+- [Formations IA](https://aibyelo.fr/fr/academy/)
+- [Studio créatif](https://aibyelo.fr/fr/studio/)
+- [À propos](https://aibyelo.fr/fr/about/)
+- [Contact](https://aibyelo.fr/fr/contact/)
+- [Journal](https://aibyelo.fr/fr/journal/)
+
+## Discovery
+- [XML sitemap](https://aibyelo.fr/sitemap.xml)
+- [Robots policy](https://aibyelo.fr/robots.txt)
