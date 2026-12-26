@@ -1,0 +1,4 @@
+project_id = "aibyelo-commerce"
+[functions.commerce]
+verify_jwt = false
+entrypoint = "./functions/commerce/index.ts"
